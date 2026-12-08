@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>umesh.officcal | Gaming Hub</title>
+    <style>
+        :root {
+            --bg-color: #0A1128;
+            --card-bg: #101B3C;
+            --orange: #FB4F14;
+            --blue: #0057B8;
+            --text-color: #FFFFFF;
+            --text-muted: #A0AEC0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Header / Navbar */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: rgba(10, 17, 40, 0.95);
+            border-bottom: 2px solid var(--blue);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .logo span.orange { color: var(--orange); }
+        .logo span.blue { color: var(--blue); }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav ul li a {
+            color: var(--text-color);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: var(--orange);
+        }
+
+        .cta-btn {
+            background-color: var(--orange);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        .cta-btn:hover {
+            background-color: #e04410;
+            transform: scale(1.05);
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(135deg, rgba(0, 87, 184, 0.15), rgba(251, 79, 20, 0.15));
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 span {
+            color: var(--orange);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+        }
+
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .btn-outline {
+            border: 2px solid var(--blue);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn-outline:hover {
+            background-color: var(--blue);
+        }
+
+        /* Games Section */
+        .container {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--orange);
+            margin: 10px auto 0 auto;
+            border-radius: 2px;
+        }
+
+        .games-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .game-card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid rgba(0, 87, 184, 0.3);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .game-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(251, 79, 20, 0.2);
+            border-color: var(--orange);
+        }
+
+        .game-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .game-card-content {
+            padding: 20px;
+        }
+
+        .game-card-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: var(--orange);
+        }
+
+        .game-card-content p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: var(--blue);
+            color: white;
+            font-size: 0.8rem;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: #070D1F;
+            color: var(--text-muted);
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            margin-top: 60px;
+        }
+
+        footer span {
+            color: var(--orange);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Navigation -->
+    <header>
+        <div class="logo">UMESH<span class="orange">.</span><span class="blue">OFFICCAL</span></div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Free Fire</a></li>
+                <li><a href="#">GTA 6</a></li>
+                <li><a href="#">Call of Duty</a></li>
+            </ul>
+        </nav>
+        <a href="#" class="cta-btn">Join Squad</a>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <h1>Welcome to <span>umesh.officcal</span> Gaming</h1>
+        <p>Your ultimate destination for high-octane gameplay highlights, custom room clips, and news for Free Fire, GTA 6, and Call of Duty.</p>
+        <div class="hero-buttons">
+            <a href="#" class="cta-btn">▶ Watch Videos</a>
+            <a href="#" class="btn-outline">Explore Games</a>
+        </div>
+    </section>
+
+    <!-- Main Games Showcase -->
+    <div class="container">
+        <h2 class="section-title">Featured Gaming Hub</h2>
+        <div class="games-grid">
+            <!-- Free Fire Card -->
+            <div class="game-card">
+                <img src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQuVwsao-AqZJhA8zlc5oHLI9XakAIG5O-aGIlxoXPEOzb6S40fph_DtX5l-dLtcobuTrdbbo2Kutxvcqo" alt="Free Fire action">
+                <div class="game-card-content">
+                    <span class="badge">Mobile Battle Royale</span>
+                    <h3>Garena Free Fire</h3>
+                    <p>Clutch 1v4 ranked highlights, custom room battles, and pro sensitivity settings to boost your gameplay.</p>
+                </div>
+            </div>
+
+            <!-- GTA 6 Card -->
+            <div class="game-card">
+                <img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRTxzztnoBA5yshQ7ty9c0sdO0WFhZDZFk5IZWen0CHh8Of-9vxbPSbZ0aW7DyuU7ouBSl-3VVbzQ68-XY" alt="GTA 6 Vice City">
+                <div class="game-card-content">
+                    <span class="badge" style="background-color: var(--orange);">Open World</span>
+                    <h3>Grand Theft Auto VI</h3>
+                    <p>Deep dives into Vice City maps, official trailer breakdowns, and the latest release news.</p>
+                </div>
+            </div>
+
+            <!-- Call of Duty Card -->
+            <div class="game-card">
+                <img src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQNi0JcnGbgLMYs23NveWDDudwVbNJuikO3ZoaUJbmw-MWuzaVKQeYZs8SFv-X6EiRJLzNaCG2xMsvwWSM" alt="Call of Duty Tactical Soldier">
+                <div class="game-card-content">
+                    <span class="badge">FPS Shooter</span>
+                    <h3>Call of Duty</h3>
+                    <p>High-precision sniper montages, multiplayer weapon loadouts, and Warzone victory strategies.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 <span>umesh.officcal</span>. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
